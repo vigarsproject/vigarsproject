@@ -119,6 +119,18 @@
         #display-quote {
             transition: opacity 0.3s ease;
         }
+
+        /* Hero Ribbon Decoration */
+        .ribbon-decoration {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 90%;
+            max-width: 600px;
+            opacity: 0.15;
+            z-index: 1;
+        }
     </style>
 </head>
 <body class="antialiased">
@@ -127,7 +139,7 @@
         <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
             <!-- Brand -->
             <a href="#" class="block transition-opacity duration-300 hover:opacity-80">
-                <img src="Logo Vigars.png" alt="Vigars Project" class="h-10 md:h-14 w-auto mix-blend-multiply">
+                <img src="vigars-logo.png" alt="Vigars Project" class="h-10 md:h-14 w-auto">
             </a>
 
             <!-- Desktop Nav -->
@@ -162,6 +174,9 @@
 
     <main>
         <section class="relative min-h-[90vh] flex items-center justify-center pt-20 overflow-hidden bg-beige">
+            <!-- Ribbon Decoration -->
+            <img src="ribbon-bow.png" alt="Decorative ribbon" class="ribbon-decoration">
+            
             <!-- Background Image -->
             <div class="absolute inset-0 w-full h-full">
                 <img src="Foto Background Utama (Hero).jpg" alt="Elegant ribbons and gifts" class="w-full h-full object-cover opacity-60 mix-blend-multiply">
